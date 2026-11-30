@@ -5,40 +5,20 @@ weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
-
 ### Đánh giá chung
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Chương trình First Cloud AI Journey (FCAJ) phù hợp với chuyên ngành Trí tuệ nhân tạo của tôi. Việc học về mạng, lưu trữ và giám sát trên AWS giúp tôi hiểu thêm những gì cần chuẩn bị để đưa một ứng dụng AI vào vận hành. Việc ghi nhật ký theo tuần cũng giúp tôi theo dõi tiến độ và nhận ra những nội dung cần thực hành thêm.
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+### Điều tôi hài lòng nhất
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+Tôi hài lòng nhất với cơ hội vận dụng kiến thức vào đề tài phát hiện tài xế buồn ngủ và mất tập trung. Khi xây dựng workshop, tôi hiểu rõ hơn vì sao cảnh báo cần được xử lý ngay trên thiết bị, còn dữ liệu mô tả sự kiện có thể đồng bộ lên AWS để xem lại. Việc giải thích lựa chọn này trong tài liệu cũng giúp tôi rèn cách trình bày một quyết định kỹ thuật.
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+### Góp ý cho các khóa sau
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+- **Công bố lộ trình ngay từ đầu.** Mỗi tuần có thể nêu rõ mục tiêu, tài liệu chính và kết quả cần đạt để thực tập sinh chủ động sắp xếp thời gian học và làm dự án.
+- **Bổ sung bài thực hành ngắn trước dự án.** Ví dụ, một bài lab có thể hướng dẫn lưu một sự kiện bằng API Gateway, Lambda và DynamoDB, sau đó xem log trên CloudWatch và dọn dẹp tài nguyên. Bài lab nên có kết quả mong đợi để người học tự kiểm tra.
+- **Tổ chức hai buổi góp ý với mentor.** Ở mốc chốt đề tài, mentor có thể góp ý về phạm vi và kiến trúc. Trước buổi demo, các nhóm có thể trình bày thử và nhận nhận xét về cách kiểm thử cũng như cách giải thích kết quả.
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+### Mong muốn sau chương trình
 
-
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
-
-
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+Tôi sẽ giới thiệu FCAJ cho các bạn muốn tìm hiểu cách kết hợp AI với các dịch vụ đám mây thông qua một dự án. Nếu có cơ hội tham gia các workshop tiếp theo, tôi muốn thực hành thêm về kiểm thử, giám sát và xử lý lỗi khi triển khai hệ thống trên AWS.

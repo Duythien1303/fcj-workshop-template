@@ -6,42 +6,20 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+The First Cloud AI Journey (FCAJ) program aligns well with my major in Artificial Intelligence. Learning about networking, storage, and monitoring on AWS helped me understand what it takes to run an AI application. Keeping a weekly worklog also helped me track my progress and identify where I needed more practice.
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+### What I Valued Most
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+The highlight for me was applying what I learned to the driver drowsiness and distraction detection project. While developing the workshop, I gained a clearer understanding of why alerts need to run on the device and why event metadata can be synced to AWS for later review. Documenting that choice also gave me practice explaining a technical decision.
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+### Suggestions for Future Cohorts
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+- **Share the learning plan at the start.** Weekly objectives, core resources, and expected outcomes would help interns plan time for both study and project work.
+- **Add short labs before the project.** For example, a lab could cover storing an event using API Gateway, Lambda, and DynamoDB, reviewing logs in CloudWatch, and cleaning up resources. It could include an expected result so interns can check their own work.
+- **Schedule two feedback sessions with mentors.** When teams settle on a topic, mentors could review the scope and architecture. Before the demo, teams could rehearse their presentation and get feedback on how they test the system and explain their results.
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+### What I Hope to Do Next
 
----
-
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
-
----
-
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+I would recommend FCAJ to anyone who wants to learn how to combine AI and cloud services through a project. If I have the opportunity to join future workshops, I would like more practice testing, monitoring, and troubleshooting systems deployed on AWS.
