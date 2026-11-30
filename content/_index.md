@@ -17,7 +17,7 @@ chapter: false
 
 &emsp; **Major:** Artificial intelligence
 
-&emsp; **Class:** Fall2026
+&emsp; **Class:** FCAJ - FPT - Season 4
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
