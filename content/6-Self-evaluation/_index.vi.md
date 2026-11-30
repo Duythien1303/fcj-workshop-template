@@ -1,6 +1,7 @@
 ---
 title: "Tự đánh giá"
 date: 2026-12-14
+publishDate: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
